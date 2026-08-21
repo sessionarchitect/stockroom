@@ -1,0 +1,13 @@
+# Mac junk
+.DS_Store
+
+# Installed packages - huge, and anyone can re-download them
+node_modules/
+
+# Secrets - passwords and API keys. NEVER commit these.
+.env
+.env.local
+
+# Build output - generated, not written by hand
+.next/
+dist/
