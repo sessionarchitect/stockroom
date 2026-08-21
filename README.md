@@ -1,4 +1,4 @@
-# Stockroom
+# Kitwarden
 
 IT asset and software license tracker.
 
